@@ -13,7 +13,9 @@ Configuration config = SimpleConfigLib.buildConfiguration(source);
 JSONObject source = new JSONObject(); // create a new empty JSONObject
 Configuration config = SimpleConfigLib.buildConfiguration(source);
 ```
-### Creating a Configuration in Version 1.0 _(Outdated)_
+<details><summary>Creating a Configuration in Version 1.0 (Outdated)</summary>
+<p>
+
 In version `1.0`, a Configuration instance was created using the Configuration class's constructor:
 ```java
 // 1. Create an empty Configuration object
@@ -27,3 +29,6 @@ Configuration config = new Configuration(new JSONObject(source));
 JSONObject source = new JSONObject(); // a new empty JSONObject
 Configuration config = new Configuration(source);
 ```
+
+</p>
+</details> 
