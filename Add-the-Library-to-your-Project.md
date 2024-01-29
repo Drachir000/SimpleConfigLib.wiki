@@ -14,7 +14,7 @@ Add the following Entries to your `pom.xml` at the correct location:
     <version>VERSION</version>
 </dependency>
 ```
-Replace VERSION with the latest release version.
+Replace VERSION with the [latest release version](https://github.com/Drachir000/SimpleConfigLib/packages/2053531).
 Now we have to relocate the Library, to ensure flawless operation. Add this to your pom.xml in the plugins section, or just modify your configuration of the maven-shade-plugin if you already have it.
 ```xml
 <plugins>
