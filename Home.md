@@ -1,1 +1,2 @@
-Welcome to the SimpleConfigLib wiki!
+# SimpleConfigLib
+A Simple Library for the handling of JSON Configurations. 
